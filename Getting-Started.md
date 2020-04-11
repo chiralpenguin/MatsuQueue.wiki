@@ -1,0 +1,1 @@
+This page will explain the basics of the configuration file, using the default file as an example.
