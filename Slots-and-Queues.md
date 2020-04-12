@@ -45,6 +45,8 @@ The priority queue has a priority of 1, is associated with the "standard" slot t
 
 The priority queue has a priority of 1, is associated with the "reserved" slot type and uses the "reserved" permission node. As the queue is associated with the "reserved" slot type, players with the permission for this queue will use that slot type, rather than the default "standard" slot type.
 
+<b>Make sure to update the "slots" and "queue" lists at the bottom of the configuration file with the names of the current queues and slots.</b>
+
 ## Understanding Queue Permissions
 To assign a player/group to a queue type, you need to give it one permission which will determine the queue and the slot. If a great has no queue permission nodes, the plugin will assign it to whichever queue has the `matsuqueue.default.default` permission node.
 
