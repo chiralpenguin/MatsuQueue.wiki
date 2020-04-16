@@ -55,7 +55,7 @@ To assign a player/group to a queue type, you need to give it one permission whi
 This shows how the plugin interprets permission nodes. The "default" slot permission, means the slot type the player will be assigned to is the "standard" slot type. The "priority" queue permission means the player will be sent to the "priority" queue for the "standard" slot type if the slot is full.
 
 ### Assigning Permissions
-Currently, if a player has multiple queue permission nodes, they will be sent to the queue with the highest (lowest value) priority. This is perfect for most setups, where each permission group will inherit permissions from the previous group but should override it's queue permission.
+Currently, if a player has multiple queue permission nodes, they will be sent to the queue with the highest (lowest value) priority. This is perfect for most setups, where each permission group will inherit permissions from the previous group but should override its queue permission.
 
 For greater control, you can negate permission nodes so that only one is resolved per-group/player. In LuckPerms, this is achieved with `/lp group <groupname> permission set matsuqueue.standard.priority false` then `/lp group <groupname> permission set matsuqueue.reserved.reserved true`.
 
