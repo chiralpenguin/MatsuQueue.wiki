@@ -59,5 +59,5 @@ Currently, if a player has multiple queue permission nodes, they will be sent to
 
 For greater control, you can negate permission nodes so that only one is resolved per-group/player. In LuckPerms, this is achieved with `/lp group <groupname> permission set matsuqueue.standard.priority false` then `/lp group <groupname> permission set matsuqueue.reserved.reserved true`.
 
-#### Note
+### Note
 This fork is intended for use in LuckPerms, other permissions plugins will work but are unsupported.
