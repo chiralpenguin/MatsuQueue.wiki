@@ -28,6 +28,10 @@ Whether or not your network uses LuckPerms as its permission plugin.
 <br><b>Default:</b> `"false"`
 <br><b>Warning: This fork is designed to work with LuckPerms. While it will likely work using any other permissions system, they are unsupported.</b>
 
+### perQueuePosition
+Whether or not to send per-queue position messages, rather than per-slot position messages. This means players will see their position in their individual queue, rather than their position in the overall queue to be placed in their slot. This may make it seem like their queue is not moving at all as all higher priority queues need to be empty before players can be sent from their queue. However, it will prevent player's queue position from appearing to increase as higher priority players are put in their queue.
+<br><b>Default:</b> `"true"`
+
 ### verbose
 Whether or not to enable verbose logging to the console. This is used for debugging and if you are submitting an issue report, you may need to include logs with verbose enabled. For regular use, this can be left default.
 <br><b>Default:</b> `"false"`
