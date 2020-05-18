@@ -1,7 +1,7 @@
 ## This page details queue commands and their permission nodes.
 
 ### For help with Slot and Queue permission nodes, see [this page](https://github.com/nitricspace/MatsuQueue/wiki/Slots-and-Queues/)
-<br>
+
 ### /queuejoin
 This command allows players to manually join the queue if they have left. It is handled the same was as if they are joining the proxy.
 <br>Permission: `queue.joinqueue`
